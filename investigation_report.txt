@@ -1,0 +1,15 @@
+SIEM Investigation Report
+
+Project:
+SIEM Log Correlation and Threat Detection System
+
+Events Observed:
+- Port Scan Activity
+- SSH Brute Force Activity
+- Web Attack Activity
+
+Correlated Findings:
+Multiple attack events originated from IP address 192.168.1.100.
+
+Conclusion:
+The SIEM engine successfully correlated multiple security events and generated a threat alert.

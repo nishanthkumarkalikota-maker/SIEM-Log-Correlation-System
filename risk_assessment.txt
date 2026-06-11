@@ -1,0 +1,10 @@
+Risk Assessment
+
+High Risk:
+Multiple attack types from same source IP
+
+Observed Risk:
+High
+
+Reason:
+Port scan, brute force, and web attack activity were correlated to a single host.
